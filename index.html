@@ -790,6 +790,33 @@ footer{padding-block:72px 56px;border-top:1px solid var(--line)}
         </ul>
       </div>
     </article>
+
+    <article class="sample">
+      <div class="s-text">
+        <span class="eyebrow">Side venture · Finance</span>
+        <h3>Monthly revenue &amp; cash reconciliation</h3>
+        <dl>
+          <div><dt>The problem</dt><dd>Money comes in from court bookings, drop-in sessions, coaching and drinks, paid by bank transfer or cash at the front desk. The booking system's numbers don't always match what actually reaches the bank and the cash box.</dd></div>
+          <div><dt>What I built</dt><dd>A monthly report that splits revenue by stream and payment method, then checks the real bank and cash totals against ALO Booking line by line. Each gap is flagged with a note on what caused it.</dd></div>
+          <div><dt>Outcome</dt><dd>Revenue has been reported this way every month since launch. Each month closes with a bank-and-cash check, so gaps such as unpaid drop-in tickets are caught and followed up early.</dd></div>
+        </dl>
+      </div>
+      <figure class="sheet xl" aria-label="Sample revenue and cash reconciliation">
+<div class="sheet-bar"><span class="file"></span>Revenue &amp; Cash Reconciliation</div>
+<div class="xl-fx"><span class="ref">G4</span><span class="fxl">fx</span><code>=IF(F4=0,"✓ Matched","⚠ Check")</code></div>
+<div class="scroll"><table class="xlg"><thead><tr><th class="corner"></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th><th>H</th></tr></thead><tbody>
+<tr><td class="rn">1</td><td class="title" colspan="8">Sample month · amounts in VND</td></tr>
+<tr><td class="rn">2</td><td class="h">Revenue stream</td><td class="h n">Bank transfer</td><td class="h n">Cash</td><td class="h n">Total received</td><td class="h n">ALO Booking</td><td class="h n">Difference</td><td class="h">Status</td><td class="h">Notes</td></tr>
+<tr><td class="rn">3</td><td>Court bookings</td><td class="n">98,400,000</td><td class="n">14,200,000</td><td class="n">112,600,000</td><td class="n">112,600,000</td><td class="n">0</td><td class="ok">✓ Matched</td><td></td></tr>
+<tr><td class="rn">4</td><td>Drop-in sessions</td><td class="n">21,600,000</td><td class="n">6,300,000</td><td class="n">27,900,000</td><td class="n">28,350,000</td><td class="diff n">−450,000</td><td class="warnc">⚠ Check</td><td>5 tickets booked, not yet paid</td></tr>
+<tr><td class="rn">5</td><td>Coaching</td><td class="n">12,000,000</td><td class="n">0</td><td class="n">12,000,000</td><td class="n">12,000,000</td><td class="n">0</td><td class="ok">✓ Matched</td><td></td></tr>
+<tr><td class="rn">6</td><td>Drinks &amp; services</td><td class="n">9,800,000</td><td class="n">11,500,000</td><td class="n">21,300,000</td><td class="n">21,300,000</td><td class="n">0</td><td class="ok">✓ Matched</td><td>Cash counted at close</td></tr>
+<tr><td class="rn">7</td><td class="tot">Total</td><td class="tot n">141,800,000</td><td class="tot n">32,000,000</td><td class="tot n">173,800,000</td><td class="tot n">174,250,000</td><td class="tot n">−450,000</td><td class="tot"></td><td class="tot"></td></tr>
+<tr><td class="rn">8</td><td class="sec">Cash share of revenue</td><td></td><td class="n">18.4%</td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<div class="tabs"><span>Revenue by stream</span><span class="on">Reconciliation</span><span>Daily cash log</span></div></figure>
+    </article>
+    <p class="ws-note" style="margin:0">Sample data. Figures are illustrative, not the venue's real numbers.</p>
   </section>
 
   <section id="experience">
